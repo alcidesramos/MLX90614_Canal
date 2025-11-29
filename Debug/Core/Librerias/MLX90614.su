@@ -1,0 +1,13 @@
+../Core/Librerias/MLX90614.c:17:9:MLX90614_Init	8	static
+../Core/Librerias/MLX90614.c:25:10:MLX90614_read16	40	static
+../Core/Librerias/MLX90614.c:37:9:MLX90614_crc8	24	static
+../Core/Librerias/MLX90614.c:53:6:MLX90614_write16	32	static
+../Core/Librerias/MLX90614.c:70:10:MLX90614_readEmissivityReg	8	static
+../Core/Librerias/MLX90614.c:75:6:MLX90614_writeEmissivityReg	16	static
+../Core/Librerias/MLX90614.c:83:8:MLX90614_readEmissivity	16	static
+../Core/Librerias/MLX90614.c:91:6:MLX90614_writeEmissivity	24	static
+../Core/Librerias/MLX90614.c:98:7:MLX90614_readTemp	24	static
+../Core/Librerias/MLX90614.c:110:8:MLX90614_readObjectTempF	8	static
+../Core/Librerias/MLX90614.c:115:8:MLX90614_readAmbientTempF	8	static
+../Core/Librerias/MLX90614.c:120:8:MLX90614_readObjectTempC	8	static
+../Core/Librerias/MLX90614.c:125:8:MLX90614_readAmbientTempC	8	static
